@@ -1,0 +1,73 @@
+name: "🚀 Feature Request"
+description: Propose a new feature, improvement, or architectural enhancement.
+title: "[FEATURE]: "
+labels: ["enhancement", "triage"]
+assignees: []
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping us improve the project! Please describe the feature you would like to see, focusing on the core problem it solves.
+
+  - type: textarea
+    id: problem-statement
+    attributes:
+      label: Is your feature request related to a problem?
+      description: A clear and concise description of what the problem is (e.g., "I'm always frustrated when...").
+      placeholder: Describe the current pain point or limitation you are facing.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed-solution
+    attributes:
+      label: Describe the Solution You'd Like
+      description: A clear and concise description of what you want to happen.
+      placeholder: Describe the feature, API design, or UI change you have in mind.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives-considered
+    attributes:
+      label: Describe Alternatives You've Considered
+      description: Are there alternative solutions, workarounds, or existing tools you have tried?
+      placeholder: List any workarounds or alternative designs you evaluated.
+    validations:
+      required: false
+
+  - type: dropdown
+    id: feature-scope
+    attributes:
+      label: Feature Scope
+      description: Which area or component of the project does this feature affect?
+      options:
+        - Core Engine / API
+        - User Interface (UI / UX)
+        - CLI Tooling
+        - Documentation
+        - Integrations & Plugins
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: contribution
+    attributes:
+      label: Would you be willing to submit a Pull Request?
+      description: Community PRs help move features forward much faster!
+      options:
+        - Yes, I can implement this feature myself.
+        - Yes, but I will need some guidance/review.
+        - No, I am just proposing the idea.
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional Context or Mockups
+      description: Add any other context, screenshots, design mockups, or reference implementations here.
+    validations:
+      required: false
